@@ -16,9 +16,6 @@
     <Folder Include="Processing\" />
     <Folder Include="Utils\" />
     <Folder Include="Services\" />
-    <Folder Include="Themes\" />
-    <Folder Include="ViewModels\" />
-    <Folder Include="Views\Pages\" />
   </ItemGroup>
 
   <ItemGroup>
